@@ -104,9 +104,7 @@ at rutrum nulla dictum.
 <div class="col-md-3">
 <div class="game-card">
 
-<img src="p23.webp" 
-alt="SNACK GAME" 
-width="300px" height="200px">
+<img src="p23.webp" alt="SNACK GAME" width="300" alt="img-fluid">
 <h3>SNACK GAME</h3>
 
 <button class="play-btn" onclick="playGame('snack.html')">
@@ -440,7 +438,7 @@ Play Now
 <div class="col-md-4">
 <div class="game-card2">
 
-<img src="pexels-kevin-malik-8762811.jpg" class="img-fluid">
+<img src="pexels-kevin-malik-8762811.jpg" alt="img-fluid">
 
 <div class="game-info">
 
@@ -469,7 +467,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 <div class="col-md-4">
 <div class="game-card2">
 
-<img src="pexels-yankrukov-9072328.jpg" class="img-fluid">
+<img src="pexels-yankrukov-9072328.jpg" alt="img-fluid">
 
 <div class="game-info">
 
@@ -498,7 +496,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 <div class="col-md-4">
 <div class="game-card2">
 
-<img src="pexels-cottonbro-4004420.jpg" class="img-fluid">
+<img src="pexels-cottonbro-4004420.jpg" alt="img-fluid">
 
 <div class="game-info">
 
@@ -545,7 +543,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 <div class="col-md-4">
 <div class="review-card">
 
-<img src="pexels-bi-ravencrow-2154273033-33357504.jpg" width="250px">
+<img src="pexels-bi-ravencrow-2154273033-33357504.jpg" width="250px" alt="Assassin's">
 
 <h4>Assassin's </h4>
 
@@ -560,7 +558,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 <div class="col-md-4">
 <div class="review-card">
 
-<img src="pexels-anastasia-shuraeva-9821830.jpg">
+<img src="pexels-anastasia-shuraeva-9821830.jpg" alt="Doom">
 
 <h4>Doom</h4>
 
@@ -575,7 +573,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 <div class="col-md-4">
 <div class="review-card">
 
-<img src="pexels-kevin-malik-8762316.jpg">
+<img src="pexels-kevin-malik-8762316.jpg" alt="Overwatch">
 
 <h4>Overwatch</h4>
 
@@ -599,7 +597,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 <div class="col-md-4">
 <div class="review-card">
 
-<img src="pexels-yankrukov-9072299.jpg">
+<img src="pexels-yankrukov-9072299.jpg" alt="GTA V">
 
 <h4>GTA V</h4>
 
@@ -614,7 +612,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 <div class="col-md-4">
 <div class="review-card">
 
-<img src="pexels-cottonbro-6557544.jpg">
+<img src="pexels-cottonbro-6557544.jpg" alt="cyberpunk">
 
 <h4>Cyberpunk</h4>
 
@@ -629,7 +627,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 <div class="col-md-4">
 <div class="review-card">
 
-<img src="pexels-ron-lach-7858750.jpg">
+<img src="pexels-ron-lach-7858750.jpg" alt="Call Of Duty">
 
 <h4>Call Of Duty</h4>
 
@@ -647,13 +645,23 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 
 <!-- LEFT RIGHT BUTTON -->
 
-<button class="carousel-control-prev" type="button" data-bs-target="#gameCarousel" data-bs-slide="prev">
+<button class="carousel-control-prev" type="button"
+data-bs-target="#gameCarousel"
+data-bs-slide="prev"
+aria-label="Previous Game">
+</button>
+
+<button class="carousel-control-next" type="button"
+data-bs-target="#gameCarousel"
+data-bs-slide="next"
+aria-label="Next Game">
+</button>
 
 <span class="carousel-control-prev-icon"></span>
 
 </button>
 
-<button class="carousel-control-next" type="button" data-bs-target="#gameCarousel" data-bs-slide="next">
+
 
 <span class="carousel-control-next-icon"></span>
 
@@ -679,13 +687,13 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 <form id="loginForm">
 
 <div class="input-box">
-<label>Username</label>
-<input type="text">
+<label for="username">Username</label>
+<input type="text" id="username">
 </div>
 
 <div class="input-box">
-<input type="password" required>
-<label>Password</label>
+<label for="password">Password</label>
+<input type="password" id="password" required>
 </div>
 
 <button type="submit" class="login-btn">
